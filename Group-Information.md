@@ -1,5 +1,5 @@
 ## Group Members:
-Colin Klein 
-* <br />Connor Brooks
-* <br />Tyler Wilson
-* <br />Stephen Proctor
+* Colin Klein 
+* Connor Brooks
+* Tyler Wilson
+* Stephen Proctor
