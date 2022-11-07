@@ -1,5 +1,5 @@
 ## Group Members:
-* Colin Klein 
-* Connor Brooks
+* Colin Klein   (MuffinOnLoL)
+* Connor Brooks (LordSheffield)
 * Tyler Wilson
 * Stephen Proctor
