@@ -1,5 +1,5 @@
 # Introduction
-## Projects may be in C++ or Python
+<br />(Projects may be in C++ or Python)
 <br />another language can be used but it requires explicit permission from the instructor
 <br />Projects must be hosted on GitHub or GitLab
 <br />Each member must contribute through their own account, don't just have a master Group account as that doesn't show push data
