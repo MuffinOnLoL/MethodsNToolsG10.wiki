@@ -4,4 +4,4 @@ The group is creating a shopping site that allows users to "purchase" and "order
 * Colin Klein -- (MuffinOnLoL)
 * Connor Brooks -- (LordSheffield)
 * Tyler Wilson -- ()
-* Stephen Proctor -- ()
+* Stephen Proctor -- (sproctor291)
